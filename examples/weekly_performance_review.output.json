@@ -1,0 +1,22 @@
+{
+  "type": "weekly_performance_review",
+  "week_of": "2026-W29",
+  "totals": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0
+  },
+  "ip_rule_suggestions": [
+    {
+      "type": "ip_rule_change_proposal",
+      "status": "needs_human_review",
+      "current_rule": "不因单条内容表现自动改变 Clara 核心定位。",
+      "proposed_rule": "若连续四周同一主题高保存、高评论，可人工评估是否提高该主题权重。",
+      "reason": "复盘可提出规则建议，但需要人工确认。",
+      "enforcement": "proposal_only_do_not_auto_apply"
+    }
+  ],
+  "markdown": "# Clara 内容复盘报告｜2026-W29\n\n## 数据汇总\n\n- views: 0\n- likes: 0\n- comments: 0\n- shares: 0\n- saves: 0\n\n## IP 规则建议\n\n- 当前规则：不因单条内容表现自动改变 Clara 核心定位。\n- 建议规则：若连续四周同一主题高保存、高评论，可人工评估是否提高该主题权重。\n- 状态：`needs_human_review`\n"
+}

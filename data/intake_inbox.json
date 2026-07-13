@@ -1,0 +1,18 @@
+[
+  {
+    "id": "inbox_example_001",
+    "type": "voice_diary",
+    "created_at": "2026-07-13",
+    "raw_content": "待补充 Clara 每日 5 分钟语音日记。",
+    "extracted_materials": {
+      "stories": [],
+      "views": [],
+      "quotes": [],
+      "conflicts": [],
+      "scenes_to_shoot": [],
+      "startup_updates": []
+    },
+    "source_ids": [],
+    "status": "needs_clara_input"
+  }
+]

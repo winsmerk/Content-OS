@@ -1,0 +1,41 @@
+[
+  {
+    "id": "trend_example_001",
+    "title": "AI 工具从炫技转向日常工作流",
+    "summary": "示例趋势：用户更关注 AI 如何嵌入具体工作流，而不是单点工具展示。",
+    "source_ids": [
+      "src_example_global_trend_report"
+    ],
+    "raw_links": [
+      "https://example.com/global-trend-report"
+    ],
+    "regions": [
+      "global",
+      "china"
+    ],
+    "trend_tags": [
+      "ai_workflow",
+      "future_work"
+    ],
+    "audience_segments": [
+      "young_professional_women",
+      "solo_founders"
+    ],
+    "emotion_keywords": [
+      "怕落后",
+      "想提升效率",
+      "反感炫技"
+    ],
+    "rising_speed": "medium",
+    "lifecycle": "long_term_trend",
+    "credibility": "example_only",
+    "china_content_transferability": "medium",
+    "clara_expression_qualification": "needs_personal_material",
+    "evidence": [
+      "示例证据：报告提到工作流化使用场景增长。"
+    ],
+    "heat_level": 4,
+    "first_seen": "2026-07-13",
+    "status": "example"
+  }
+]

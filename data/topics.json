@@ -1,0 +1,47 @@
+[
+  {
+    "id": "topic_example_001",
+    "title": "为什么 AI 工具越多，普通人越需要自己的工作流？",
+    "angle": "把 AI 热点落到年轻女性的可持续成长和个人工作流建设。",
+    "target_user": "想提升效率但不想被成功学绑架的年轻女性",
+    "content_pillar": "new_life_solutions",
+    "topic_tier": "raw_direction",
+    "trend_signal_ids": [
+      "trend_example_001"
+    ],
+    "trend_interpretation_ids": [
+      "interpretation_example_001"
+    ],
+    "psychology_signal_ids": [
+      "psy_example_001"
+    ],
+    "personal_material_ids": [
+      "pm_clara_placeholder_001"
+    ],
+    "viral_structure_ids": [
+      "viral_example_001"
+    ],
+    "source_ids": [
+      "src_example_global_trend_report",
+      "src_example_cn_social_observation"
+    ],
+    "bold_conclusion": "真正有用的 AI，不是让你看起来更忙，而是帮你删掉不能复利的事。",
+    "story_scene": "needs_clara_input",
+    "action_steps": [
+      "固定身体时间",
+      "固定深度工作时间",
+      "删除不产生结果的忙碌"
+    ],
+    "recommended_format": "生活Vlog画面 + 口播旁白",
+    "long_term_value": 8,
+    "positioning_fit": 16,
+    "execution_feasibility": 3,
+    "anxiety_risk": "low",
+    "similarity_risk": "medium",
+    "requires_anxiety": false,
+    "lacks_conflict_or_story": false,
+    "trust_risk": "low",
+    "score": null,
+    "status": "needs_clara_input"
+  }
+]

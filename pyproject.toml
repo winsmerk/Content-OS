@@ -1,0 +1,9 @@
+[project]
+name = "clara-content-os"
+version = "0.1.0"
+description = "A Markdown and JSON first content production OS for Clara."
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+

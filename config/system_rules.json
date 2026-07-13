@@ -1,0 +1,155 @@
+{
+  "system_name": "Clara Content OS",
+  "phase": 2,
+  "output_formats": [
+    "markdown",
+    "json"
+  ],
+  "content_constitution": {
+    "status": "article_proposed_needs_clara_confirmation",
+    "source": "/Users/lww/Downloads/内容Agent.md",
+    "one_sentence_positioning": "大鹅 Clara：在全球生活与创业现场，为普通女生寻找 AI 时代更自由、更健康、更富有生命力的人生解法。",
+    "highest_decision_standard": "亲自试验新人生，并把全球新趋势翻译成普通女生可以执行的方法。",
+    "content_formula": "全球信号 × 用户情绪 × Clara真实人生 × 爆款表达形式",
+    "content_pillars": [
+      {
+        "id": "new_life_solutions",
+        "name": "新人生解法",
+        "role": "负责流量",
+        "target_ratio": 0.3
+      },
+      {
+        "id": "twenty_percent_energy_health_beauty",
+        "name": "20分精力的健康与美",
+        "role": "负责大众传播",
+        "target_ratio": 0.18
+      },
+      {
+        "id": "global_life_people_samples",
+        "name": "全球生活与人物样本",
+        "role": "负责差异化",
+        "target_ratio": 0.22
+      },
+      {
+        "id": "clara_startup_reality_show",
+        "name": "Clara创业真人秀",
+        "role": "负责信任与商业价值",
+        "target_ratio": 0.2
+      },
+      {
+        "id": "life_vlog_experiments",
+        "name": "生活Vlog与实验型内容",
+        "role": "负责亲近感和形式测试",
+        "target_ratio": 0.1
+      }
+    ],
+    "topic_mix_rule": {
+      "evergreen_motifs": 0.6,
+      "recent_trends": 0.25,
+      "window_hotspots": 0.15
+    }
+  },
+  "hard_rules": [
+    {
+      "id": "no_fictional_clara_story",
+      "rule": "不得虚构 Clara 没有经历过的故事。",
+      "enforcement": "Any script or topic using Clara personal narrative must cite personal_material_ids with verification_status approved or user_confirmed."
+    },
+    {
+      "id": "source_required",
+      "rule": "每次生成内容时必须引用具体的信息来源。",
+      "enforcement": "Generated content must include at least one source_id."
+    },
+    {
+      "id": "personal_material_required",
+      "rule": "每次生成内容时必须引用 Clara 的个人素材。",
+      "enforcement": "Generated scripts and topic packages must include at least one personal_material_id."
+    },
+    {
+      "id": "positioning_fit_required",
+      "rule": "不得仅因为热度高就推荐与 Clara 定位无关的内容。",
+      "enforcement": "Topic score requires positioning_fit >= 16 out of 20 and a valid content_pillar."
+    },
+    {
+      "id": "core_ip_rules_locked",
+      "rule": "系统只能建议修改 IP 规则，不得自动覆盖核心规则。",
+      "enforcement": "Core IP updates are written as proposals only."
+    },
+    {
+      "id": "no_anxiety_manufacturing",
+      "rule": "需要制造女性焦虑才能成立的内容不得进入脚本阶段。",
+      "enforcement": "Topics with requires_anxiety=true or anxiety_risk=high are rejected."
+    },
+    {
+      "id": "no_copycat_expression",
+      "rule": "和同类博主表达高度相似的内容不得推荐。",
+      "enforcement": "Topics with similarity_risk=high are rejected."
+    },
+    {
+      "id": "long_term_asset_required",
+      "rule": "只有热点、没有长期价值的内容不得推荐。",
+      "enforcement": "Topic score requires long_term_value >= 6 out of 10."
+    }
+  ],
+  "topic_funnel": {
+    "raw_directions_per_day": 20,
+    "qualified_topics_per_day": 10,
+    "focus_topics_per_day": 5,
+    "shoot_now_topics_per_day": 2
+  },
+  "script_package_requirements": [
+    "traffic_angle",
+    "personality_angle",
+    "method_angle",
+    "5_titles",
+    "3_openings",
+    "60s_script",
+    "90s_script",
+    "xiaohongshu_text",
+    "douyin_title",
+    "video_account_title",
+    "instagram_direction",
+    "shot_list",
+    "b_roll_list",
+    "cover_text",
+    "comment_questions",
+    "3_sequels"
+  ],
+  "automation_tasks": [
+    {
+      "id": "daily_information_collection",
+      "schedule": "daily 06:00-07:00",
+      "output": "合并去重后的信息与来源校验"
+    },
+    {
+      "id": "daily_trend_brief",
+      "schedule": "daily 07:30",
+      "output": "10分钟内可读完的趋势简报"
+    },
+    {
+      "id": "daily_material_conversion",
+      "schedule": "daily 12:00",
+      "output": "语音、会议、创业进展拆解为故事/观点/金句/冲突/可拍场景"
+    },
+    {
+      "id": "daily_topic_rescore",
+      "schedule": "daily 20:00",
+      "output": "趋势与素材重新匹配后的选题评分"
+    },
+    {
+      "id": "weekly_topic_meeting_pack",
+      "schedule": "monday",
+      "output": "下周选题会议包"
+    },
+    {
+      "id": "script_pack_after_approval",
+      "trigger": "topic.status == approved",
+      "output": "完整脚本生产包"
+    },
+    {
+      "id": "weekly_performance_review",
+      "schedule": "sunday",
+      "output": "内容表现复盘报告"
+    }
+  ]
+}

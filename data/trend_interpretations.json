@@ -1,0 +1,17 @@
+[
+  {
+    "id": "interpretation_example_001",
+    "trend_signal_id": "trend_example_001",
+    "what_happened": "AI 内容从工具展示转向工作流展示。",
+    "why_now": "用户已经看过大量单点工具演示，开始关心真实工作和生活中的持续收益。",
+    "user_psychology_reflected": "想变强，但讨厌被成功学和工具焦虑绑架。",
+    "lifecycle_judgement": "long_term_trend",
+    "china_young_women_relevance": "年轻女性既希望提高竞争力，也希望避免把生活变成无尽自我优化。",
+    "clara_expression_qualification": "needs_clara_input",
+    "clara_possible_angle": "只有 Clara 确认自身 AI 工作流、创业或生活实验后，才能转成第一人称内容。",
+    "source_ids": [
+      "src_example_global_trend_report"
+    ],
+    "status": "needs_clara_input"
+  }
+]

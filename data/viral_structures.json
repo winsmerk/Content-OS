@@ -1,0 +1,55 @@
+[
+  {
+    "id": "viral_example_001",
+    "name": "反常识开场 + 个人边界 + 三步方法",
+    "platform": [
+      "douyin",
+      "xiaohongshu",
+      "video_account"
+    ],
+    "title": "示例标题结构",
+    "first_3_seconds": "你不是不自律，你只是终于不想再拿痛苦证明自己了。",
+    "core_conflict": "想变好与不想被规训之间的冲突。",
+    "narrative_structure": [
+      "大胆结论",
+      "真实场景",
+      "深层解释",
+      "普通人方法",
+      "有讨论度的结尾"
+    ],
+    "emotional_arc": [
+      "被说中",
+      "松一口气",
+      "获得方法",
+      "愿意讨论"
+    ],
+    "visual_form": "生活 Vlog 画面 + 口播旁白",
+    "duration_seconds": 60,
+    "comment_disputes": [
+      "不卷是否会落后",
+      "自律和自由是否冲突"
+    ],
+    "share_reason": "替用户说出了难以表达的矛盾。",
+    "mechanism_to_learn": "学习冲突和结构，不模仿表层语气。",
+    "surface_elements_not_to_copy": [
+      "夸张标题党",
+      "制造年龄焦虑"
+    ],
+    "structure": [
+      "用一句反常识观点打断用户预期",
+      "说明这个观点适用和不适用的人",
+      "给出三步可执行方法",
+      "用温和 CTA 邀请用户保存或评论"
+    ],
+    "best_for": [
+      "观点型",
+      "方法型",
+      "创业复盘型"
+    ],
+    "risk_notes": "如果没有 Clara 个人素材支撑，不能加入第一人称创业故事。",
+    "source_ids": [
+      "src_content_agent_article",
+      "src_example_cn_social_observation"
+    ]
+  }
+]

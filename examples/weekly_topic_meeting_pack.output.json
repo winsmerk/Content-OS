@@ -1,0 +1,42 @@
+{
+  "type": "weekly_topic_meeting_pack",
+  "week_of": "2026-W29",
+  "topics": [
+    {
+      "topic_id": "topic_example_001",
+      "title": "为什么 AI 工具越多，普通人越需要自己的工作流？",
+      "angle": "把 AI 热点落到年轻女性的可持续成长和个人工作流建设。",
+      "status": "needs_clara_input",
+      "score": {
+        "total": 64,
+        "breakdown": {
+          "trend_evidence": 16,
+          "user_psychology": 20,
+          "positioning_fit": 15,
+          "personal_material_support": 0,
+          "viral_structure_fit": 10,
+          "execution_feasibility": 3
+        },
+        "recommendation": "hold",
+        "thresholds": {
+          "total_minimum": 75,
+          "positioning_fit_minimum": 20,
+          "personal_material_support_minimum": 12
+        },
+        "missing": [
+          "approved_personal_material"
+        ]
+      },
+      "citations": {
+        "source_ids": [
+          "src_example_global_trend_report",
+          "src_example_cn_social_observation"
+        ],
+        "personal_material_ids": [
+          "pm_clara_placeholder_001"
+        ]
+      }
+    }
+  ],
+  "markdown": "# Clara 下周选题会议包｜2026-W29\n\n## 为什么 AI 工具越多，普通人越需要自己的工作流？\n\n- 选题 ID：`topic_example_001`\n- 角度：把 AI 热点落到年轻女性的可持续成长和个人工作流建设。\n- 状态：`needs_clara_input`\n- 评分：64/100（hold）\n- 信息来源：src_example_global_trend_report, src_example_cn_social_observation\n- Clara 素材：pm_clara_placeholder_001\n"
+}

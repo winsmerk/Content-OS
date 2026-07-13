@@ -1,0 +1,54 @@
+[
+  {
+    "id": "src_content_agent_article",
+    "name": "内容Agent.md",
+    "type": "user_provided_strategy_doc",
+    "url": "/Users/lww/Downloads/内容Agent.md",
+    "region": "china",
+    "language": "zh-CN",
+    "focus_area": [
+      "content_strategy",
+      "clara_ip",
+      "agent_workflow"
+    ],
+    "credibility": "user_provided",
+    "update_frequency": "one_time",
+    "auto_collect": false,
+    "valid_topic_count": 0,
+    "notes": "用户提供的内容智能系统文章，用于优化 Clara Content OS 框架。"
+  },
+  {
+    "id": "src_example_global_trend_report",
+    "name": "Example Global Trend Report",
+    "type": "report",
+    "url": "https://example.com/global-trend-report",
+    "region": "global",
+    "language": "en",
+    "focus_area": [
+      "future_work",
+      "ai"
+    ],
+    "credibility": "example_only",
+    "update_frequency": "unknown",
+    "auto_collect": false,
+    "valid_topic_count": 0,
+    "notes": "示例来源，仅用于测试数据结构；真实使用时请替换。"
+  },
+  {
+    "id": "src_example_cn_social_observation",
+    "name": "Example CN Social Observation",
+    "type": "social_observation",
+    "url": "https://example.com/cn-social-observation",
+    "region": "china",
+    "language": "zh-CN",
+    "focus_area": [
+      "young_women",
+      "social_emotion"
+    ],
+    "credibility": "example_only",
+    "update_frequency": "unknown",
+    "auto_collect": false,
+    "valid_topic_count": 0,
+    "notes": "示例来源，仅用于测试数据结构。"
+  }
+]

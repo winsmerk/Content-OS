@@ -1,0 +1,43 @@
+[
+  {
+    "id": "perf_example_001",
+    "script_id": "script_example_missing",
+    "platform": "example_platform",
+    "published_at": "2026-07-13",
+    "content_pillar": "new_life_solutions",
+    "topic": "示例主题",
+    "title_structure": "反常识开场",
+    "opening_type": "bold_conclusion",
+    "video_duration_seconds": 0,
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "completion_rate": 0,
+      "followers_gained": 0,
+      "search_traffic": 0,
+      "business_leads": 0
+    },
+    "qualitative_feedback": [
+      "示例数据，请替换为真实发布表现。"
+    ],
+    "comment_emotions": [],
+    "problem_diagnosis": {
+      "topic": "unknown",
+      "title": "unknown",
+      "opening": "unknown",
+      "pace": "unknown",
+      "expression": "unknown"
+    },
+    "high_quality_signals": {
+      "trust": 0,
+      "commercial_opportunity": 0,
+      "interview_resources": 0,
+      "startup_collaboration": 0
+    },
+    "worth_sequel": false,
+    "review_notes": "脚本 ID 为占位，不参与真实复盘。"
+  }
+]

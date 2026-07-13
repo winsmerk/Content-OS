@@ -1,0 +1,22 @@
+[
+  {
+    "id": "psy_example_001",
+    "motif": "怕落后，但又不想卷",
+    "signal": "想变强，但讨厌被成功学绑架",
+    "audience": "中国年轻女性用户",
+    "surface_expression": "我想提升效率，但不想每天都像在打仗。",
+    "underlying_desire": "获得更自由、更可持续的成长路径。",
+    "tension": "希望提升效率和竞争力，同时抗拒被单一成功叙事压迫。",
+    "desire": "获得更自由、更可持续的成长路径。",
+    "fear": "害怕努力之后仍然被评价为不够好。",
+    "anxiety_risk": "medium",
+    "source_ids": [
+      "src_example_cn_social_observation"
+    ],
+    "evidence": [
+      "示例观察：评论区常出现对效率、松弛感、自我价值的混合表达。"
+    ],
+    "sample_comments": [],
+    "last_seen": "2026-07-13"
+  }
+]

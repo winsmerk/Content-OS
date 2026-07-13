@@ -1,0 +1,44 @@
+[
+  {
+    "id": "pm_clara_placeholder_001",
+    "type": "placeholder",
+    "title": "Clara 真实经历待补充",
+    "details": "此条不能作为真实经历使用，只用于提醒补充 Clara 的经历、观点、创业项目或内容历史。",
+    "content_pillars": [],
+    "material_forms": [
+      "needs_input"
+    ],
+    "tags": [
+      "needs_input"
+    ],
+    "verification_status": "needs_clara_input",
+    "usable_boundaries": "不得写成 Clara 已发生过的故事。",
+    "public_data": [],
+    "private_or_forbidden_data": [],
+    "source_note": "来自 profiles/clara_ip_base.md 的待补充模板。"
+  },
+  {
+    "id": "pm_clara_article_proposed_positioning",
+    "type": "positioning_proposal",
+    "title": "大鹅 Clara 内容定位草案",
+    "details": "在全球生活与创业现场，为普通女生寻找 AI 时代更自由、更健康、更富有生命力的人生解法。",
+    "content_pillars": [
+      "new_life_solutions",
+      "global_life_people_samples",
+      "clara_startup_reality_show"
+    ],
+    "material_forms": [
+      "positioning",
+      "viewpoint"
+    ],
+    "tags": [
+      "content_constitution",
+      "needs_confirmation"
+    ],
+    "verification_status": "needs_clara_input",
+    "usable_boundaries": "可作为定位草案讨论；未经 Clara 确认，不得包装成已公开 IP 宣言。",
+    "public_data": [],
+    "private_or_forbidden_data": [],
+    "source_note": "/Users/lww/Downloads/内容Agent.md"
+  }
+]

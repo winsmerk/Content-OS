@@ -1,0 +1,25 @@
+{
+  "type": "daily_trend_brief",
+  "date": "2026-07-13",
+  "items": [
+    {
+      "trend_id": "trend_example_001",
+      "title": "AI 工具从炫技转向日常工作流",
+      "summary": "示例趋势：用户更关注 AI 如何嵌入具体工作流，而不是单点工具展示。",
+      "regions": [
+        "global",
+        "china"
+      ],
+      "evidence": [
+        "示例证据：报告提到工作流化使用场景增长。"
+      ],
+      "citations": {
+        "source_ids": [
+          "src_example_global_trend_report"
+        ],
+        "personal_material_ids": []
+      }
+    }
+  ],
+  "markdown": "# Clara 每日趋势简报｜2026-07-13\n\n## AI 工具从炫技转向日常工作流\n\n- 趋势 ID：`trend_example_001`\n- 摘要：示例趋势：用户更关注 AI 如何嵌入具体工作流，而不是单点工具展示。\n- 来源：src_example_global_trend_report\n"
+}
