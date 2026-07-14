@@ -1,25 +1,201 @@
 {
   "type": "daily_trend_brief",
   "date": "2026-07-13",
-  "items": [
+  "global_changes": [
     {
-      "trend_id": "trend_example_001",
-      "title": "AI 工具从炫技转向日常工作流",
-      "summary": "示例趋势：用户更关注 AI 如何嵌入具体工作流，而不是单点工具展示。",
+      "trend_id": "trend_google_20260713_lindsey_graham",
+      "title": "Google Trends: lindsey graham",
+      "summary": "lindsey graham is trending on Google Trends Trending Now (US). Search volume: 5M+ searches. Status: Active.",
       "regions": [
-        "global",
-        "china"
+        "US"
       ],
+      "lifecycle": "short_term_hotspot",
+      "china_relevance": "needs_analysis",
+      "clara_qualification": "needs_clara_or_editor_review",
       "evidence": [
-        "示例证据：报告提到工作流化使用场景增长。"
+        "Google Trends Trending Now keyword: lindsey graham",
+        "Search volume: 5M+ searches",
+        "Started/status: 24h ago / Active",
+        "Related queries: lindsey graham cause of death, aortic dissection"
       ],
       "citations": {
         "source_ids": [
-          "src_example_global_trend_report"
+          "src_google_trends_trending_now"
+        ],
+        "personal_material_ids": []
+      }
+    },
+    {
+      "trend_id": "trend_google_20260713_one_big_beautiful_bill_act",
+      "title": "Google Trends: one big beautiful bill act",
+      "summary": "one big beautiful bill act is trending on Google Trends Trending Now (US). Search volume: 100K+ searches. Status: Active.",
+      "regions": [
+        "US"
+      ],
+      "lifecycle": "short_term_hotspot",
+      "china_relevance": "needs_analysis",
+      "clara_qualification": "needs_clara_or_editor_review",
+      "evidence": [
+        "Google Trends Trending Now keyword: one big beautiful bill act",
+        "Search volume: 100K+ searches",
+        "Started/status: 18h ago / Active",
+        "Related queries: it"
+      ],
+      "citations": {
+        "source_ids": [
+          "src_google_trends_trending_now"
+        ],
+        "personal_material_ids": []
+      }
+    },
+    {
+      "trend_id": "trend_google_20260713_who_won_love_island",
+      "title": "Google Trends: who won love island",
+      "summary": "who won love island is trending on Google Trends Trending Now (US). Search volume: 200K+ searches. Status: Active.",
+      "regions": [
+        "US"
+      ],
+      "lifecycle": "short_term_hotspot",
+      "china_relevance": "needs_analysis",
+      "clara_qualification": "needs_clara_or_editor_review",
+      "evidence": [
+        "Google Trends Trending Now keyword: who won love island",
+        "Search volume: 200K+ searches",
+        "Started/status: 10h ago / Active",
+        "Related queries: love island usa season 8 winners"
+      ],
+      "citations": {
+        "source_ids": [
+          "src_google_trends_trending_now"
         ],
         "personal_material_ids": []
       }
     }
   ],
-  "markdown": "# Clara 每日趋势简报｜2026-07-13\n\n## AI 工具从炫技转向日常工作流\n\n- 趋势 ID：`trend_example_001`\n- 摘要：示例趋势：用户更关注 AI 如何嵌入具体工作流，而不是单点工具展示。\n- 来源：src_example_global_trend_report\n"
+  "china_women_psychology_signals": [
+    {
+      "id": "psy_example_001",
+      "motif": "怕落后，但又不想卷",
+      "signal": "想变强，但讨厌被成功学绑架",
+      "audience": "中国年轻女性用户",
+      "surface_expression": "我想提升效率，但不想每天都像在打仗。",
+      "underlying_desire": "获得更自由、更可持续的成长路径。",
+      "tension": "希望提升效率和竞争力，同时抗拒被单一成功叙事压迫。",
+      "desire": "获得更自由、更可持续的成长路径。",
+      "fear": "害怕努力之后仍然被评价为不够好。",
+      "anxiety_risk": "medium",
+      "source_ids": [
+        "src_example_cn_social_observation"
+      ],
+      "evidence": [
+        "示例观察：评论区常出现对效率、松弛感、自我价值的混合表达。"
+      ],
+      "sample_comments": [],
+      "last_seen": "2026-07-13"
+    }
+  ],
+  "viral_structure_samples": [
+    {
+      "id": "viral_example_001",
+      "name": "反常识开场 + 个人边界 + 三步方法",
+      "platform": [
+        "douyin",
+        "xiaohongshu",
+        "video_account"
+      ],
+      "title": "示例标题结构",
+      "first_3_seconds": "你不是不自律，你只是终于不想再拿痛苦证明自己了。",
+      "core_conflict": "想变好与不想被规训之间的冲突。",
+      "narrative_structure": [
+        "大胆结论",
+        "真实场景",
+        "深层解释",
+        "普通人方法",
+        "有讨论度的结尾"
+      ],
+      "emotional_arc": [
+        "被说中",
+        "松一口气",
+        "获得方法",
+        "愿意讨论"
+      ],
+      "visual_form": "生活 Vlog 画面 + 口播旁白",
+      "duration_seconds": 60,
+      "comment_disputes": [
+        "不卷是否会落后",
+        "自律和自由是否冲突"
+      ],
+      "share_reason": "替用户说出了难以表达的矛盾。",
+      "mechanism_to_learn": "学习冲突和结构，不模仿表层语气。",
+      "surface_elements_not_to_copy": [
+        "夸张标题党",
+        "制造年龄焦虑"
+      ],
+      "structure": [
+        "用一句反常识观点打断用户预期",
+        "说明这个观点适用和不适用的人",
+        "给出三步可执行方法",
+        "用温和 CTA 邀请用户保存或评论"
+      ],
+      "best_for": [
+        "观点型",
+        "方法型",
+        "创业复盘型"
+      ],
+      "risk_notes": "如果没有 Clara 个人素材支撑，不能加入第一人称创业故事。",
+      "source_ids": [
+        "src_content_agent_article",
+        "src_example_cn_social_observation"
+      ]
+    }
+  ],
+  "preliminary_topics": [
+    {
+      "id": "topic_example_001",
+      "title": "为什么 AI 工具越多，普通人越需要自己的工作流？",
+      "angle": "把 AI 热点落到年轻女性的可持续成长和个人工作流建设。",
+      "target_user": "想提升效率但不想被成功学绑架的年轻女性",
+      "content_pillar": "new_life_solutions",
+      "topic_tier": "raw_direction",
+      "trend_signal_ids": [
+        "trend_example_001"
+      ],
+      "trend_interpretation_ids": [
+        "interpretation_example_001"
+      ],
+      "psychology_signal_ids": [
+        "psy_example_001"
+      ],
+      "personal_material_ids": [
+        "pm_clara_placeholder_001"
+      ],
+      "viral_structure_ids": [
+        "viral_example_001"
+      ],
+      "source_ids": [
+        "src_example_global_trend_report",
+        "src_example_cn_social_observation"
+      ],
+      "bold_conclusion": "真正有用的 AI，不是让你看起来更忙，而是帮你删掉不能复利的事。",
+      "story_scene": "needs_clara_input",
+      "action_steps": [
+        "固定身体时间",
+        "固定深度工作时间",
+        "删除不产生结果的忙碌"
+      ],
+      "recommended_format": "生活Vlog画面 + 口播旁白",
+      "long_term_value": 8,
+      "positioning_fit": 16,
+      "execution_feasibility": 3,
+      "anxiety_risk": "low",
+      "similarity_risk": "medium",
+      "requires_anxiety": false,
+      "lacks_conflict_or_story": false,
+      "trust_risk": "low",
+      "score": null,
+      "status": "needs_clara_input"
+    }
+  ],
+  "window_topic": null,
+  "markdown": "# Clara 每日趋势简报｜2026-07-13\n\n## 3个值得关注的全球变化\n- **Google Trends: lindsey graham**：lindsey graham is trending on Google Trends Trending Now (US). Search volume: 5M+ searches. Status: Active.\n  - 中国年轻女性相关性：needs_analysis\n  - Clara表达资格：needs_clara_or_editor_review\n  - 来源：src_google_trends_trending_now\n- **Google Trends: one big beautiful bill act**：one big beautiful bill act is trending on Google Trends Trending Now (US). Search volume: 100K+ searches. Status: Active.\n  - 中国年轻女性相关性：needs_analysis\n  - Clara表达资格：needs_clara_or_editor_review\n  - 来源：src_google_trends_trending_now\n- **Google Trends: who won love island**：who won love island is trending on Google Trends Trending Now (US). Search volume: 200K+ searches. Status: Active.\n  - 中国年轻女性相关性：needs_analysis\n  - Clara表达资格：needs_clara_or_editor_review\n  - 来源：src_google_trends_trending_now\n\n## 3个中国女性情绪信号\n- 怕落后，但又不想卷：希望提升效率和竞争力，同时抗拒被单一成功叙事压迫。\n\n## 5条爆款结构\n- 反常识开场 + 个人边界 + 三步方法：想变好与不想被规训之间的冲突。\n\n## 5个初步选题\n- 为什么 AI 工具越多，普通人越需要自己的工作流？（needs_clara_input）\n\n## 窗口型话题\n暂无。\n"
 }

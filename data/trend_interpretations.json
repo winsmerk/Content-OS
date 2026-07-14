@@ -13,5 +13,155 @@
       "src_example_global_trend_report"
     ],
     "status": "needs_clara_input"
+  },
+  {
+    "id": "interpretation_trend_google_20260713_lindsey_graham",
+    "trend_signal_id": "trend_google_20260713_lindsey_graham",
+    "what_happened": "lindsey graham is trending on Google Trends Trending Now (US). Search volume: 5M+ searches. Status: Active.",
+    "why_now": "needs_human_or_ai_analysis",
+    "user_psychology_reflected": "needs_human_or_ai_analysis",
+    "lifecycle_judgement": "short_term_hotspot",
+    "china_young_women_relevance": "needs_analysis",
+    "clara_expression_qualification": "needs_clara_or_editor_review",
+    "clara_possible_angle": "Do not convert to Clara content until it matches a content pillar and cites approved Clara personal material.",
+    "source_ids": [
+      "src_google_trends_trending_now"
+    ],
+    "status": "needs_analysis"
+  },
+  {
+    "id": "interpretation_trend_google_20260713_one_big_beautiful_bill_act",
+    "trend_signal_id": "trend_google_20260713_one_big_beautiful_bill_act",
+    "what_happened": "one big beautiful bill act is trending on Google Trends Trending Now (US). Search volume: 100K+ searches. Status: Active.",
+    "why_now": "needs_human_or_ai_analysis",
+    "user_psychology_reflected": "needs_human_or_ai_analysis",
+    "lifecycle_judgement": "short_term_hotspot",
+    "china_young_women_relevance": "needs_analysis",
+    "clara_expression_qualification": "needs_clara_or_editor_review",
+    "clara_possible_angle": "Do not convert to Clara content until it matches a content pillar and cites approved Clara personal material.",
+    "source_ids": [
+      "src_google_trends_trending_now"
+    ],
+    "status": "needs_analysis"
+  },
+  {
+    "id": "interpretation_trend_google_20260713_who_won_love_island",
+    "trend_signal_id": "trend_google_20260713_who_won_love_island",
+    "what_happened": "who won love island is trending on Google Trends Trending Now (US). Search volume: 200K+ searches. Status: Active.",
+    "why_now": "needs_human_or_ai_analysis",
+    "user_psychology_reflected": "needs_human_or_ai_analysis",
+    "lifecycle_judgement": "short_term_hotspot",
+    "china_young_women_relevance": "needs_analysis",
+    "clara_expression_qualification": "needs_clara_or_editor_review",
+    "clara_possible_angle": "Do not convert to Clara content until it matches a content pillar and cites approved Clara personal material.",
+    "source_ids": [
+      "src_google_trends_trending_now"
+    ],
+    "status": "needs_analysis"
+  },
+  {
+    "id": "interpretation_trend_google_20260713_jeff_bezos",
+    "trend_signal_id": "trend_google_20260713_jeff_bezos",
+    "what_happened": "jeff bezos is trending on Google Trends Trending Now (US). Search volume: 50K+ searches. Status: Active.",
+    "why_now": "needs_human_or_ai_analysis",
+    "user_psychology_reflected": "needs_human_or_ai_analysis",
+    "lifecycle_judgement": "short_term_hotspot",
+    "china_young_women_relevance": "needs_analysis",
+    "clara_expression_qualification": "needs_clara_or_editor_review",
+    "clara_possible_angle": "Do not convert to Clara content until it matches a content pillar and cites approved Clara personal material.",
+    "source_ids": [
+      "src_google_trends_trending_now"
+    ],
+    "status": "needs_analysis"
+  },
+  {
+    "id": "interpretation_trend_google_20260713_josh_grisetti",
+    "trend_signal_id": "trend_google_20260713_josh_grisetti",
+    "what_happened": "josh grisetti is trending on Google Trends Trending Now (US). Search volume: 20K+ searches. Status: Active.",
+    "why_now": "needs_human_or_ai_analysis",
+    "user_psychology_reflected": "needs_human_or_ai_analysis",
+    "lifecycle_judgement": "short_term_hotspot",
+    "china_young_women_relevance": "needs_analysis",
+    "clara_expression_qualification": "needs_clara_or_editor_review",
+    "clara_possible_angle": "Do not convert to Clara content until it matches a content pillar and cites approved Clara personal material.",
+    "source_ids": [
+      "src_google_trends_trending_now"
+    ],
+    "status": "needs_analysis"
+  },
+  {
+    "id": "interpretation_trend_google_20260713_nascar",
+    "trend_signal_id": "trend_google_20260713_nascar",
+    "what_happened": "nascar is trending on Google Trends Trending Now (US). Search volume: 100K+ searches. Status: Active.",
+    "why_now": "needs_human_or_ai_analysis",
+    "user_psychology_reflected": "needs_human_or_ai_analysis",
+    "lifecycle_judgement": "short_term_hotspot",
+    "china_young_women_relevance": "needs_analysis",
+    "clara_expression_qualification": "needs_clara_or_editor_review",
+    "clara_possible_angle": "Do not convert to Clara content until it matches a content pillar and cites approved Clara personal material.",
+    "source_ids": [
+      "src_google_trends_trending_now"
+    ],
+    "status": "needs_analysis"
+  },
+  {
+    "id": "interpretation_trend_google_20260713_sky_vs_wings",
+    "trend_signal_id": "trend_google_20260713_sky_vs_wings",
+    "what_happened": "sky vs wings is trending on Google Trends Trending Now (US). Search volume: 50K+ searches. Status: Active.",
+    "why_now": "needs_human_or_ai_analysis",
+    "user_psychology_reflected": "needs_human_or_ai_analysis",
+    "lifecycle_judgement": "short_term_hotspot",
+    "china_young_women_relevance": "needs_analysis",
+    "clara_expression_qualification": "needs_clara_or_editor_review",
+    "clara_possible_angle": "Do not convert to Clara content until it matches a content pillar and cites approved Clara personal material.",
+    "source_ids": [
+      "src_google_trends_trending_now"
+    ],
+    "status": "needs_analysis"
+  },
+  {
+    "id": "interpretation_trend_google_20260713_max_holloway_conor_mcgregor_ufc_329",
+    "trend_signal_id": "trend_google_20260713_max_holloway_conor_mcgregor_ufc_329",
+    "what_happened": "max holloway conor mcgregor ufc 329 is trending on Google Trends Trending Now (US). Search volume: 20K+ searches. Status: Active.",
+    "why_now": "needs_human_or_ai_analysis",
+    "user_psychology_reflected": "needs_human_or_ai_analysis",
+    "lifecycle_judgement": "short_term_hotspot",
+    "china_young_women_relevance": "needs_analysis",
+    "clara_expression_qualification": "needs_clara_or_editor_review",
+    "clara_possible_angle": "Do not convert to Clara content until it matches a content pillar and cites approved Clara personal material.",
+    "source_ids": [
+      "src_google_trends_trending_now"
+    ],
+    "status": "needs_analysis"
+  },
+  {
+    "id": "interpretation_trend_google_20260713_bankruptcy",
+    "trend_signal_id": "trend_google_20260713_bankruptcy",
+    "what_happened": "bankruptcy is trending on Google Trends Trending Now (US). Search volume: 50K+ searches. Status: Active.",
+    "why_now": "needs_human_or_ai_analysis",
+    "user_psychology_reflected": "needs_human_or_ai_analysis",
+    "lifecycle_judgement": "short_term_hotspot",
+    "china_young_women_relevance": "needs_analysis",
+    "clara_expression_qualification": "needs_clara_or_editor_review",
+    "clara_possible_angle": "Do not convert to Clara content until it matches a content pillar and cites approved Clara personal material.",
+    "source_ids": [
+      "src_google_trends_trending_now"
+    ],
+    "status": "needs_analysis"
+  },
+  {
+    "id": "interpretation_trend_google_20260713_bison_attack_yellowstone",
+    "trend_signal_id": "trend_google_20260713_bison_attack_yellowstone",
+    "what_happened": "bison attack yellowstone is trending on Google Trends Trending Now (US). Search volume: 20K+ searches. Status: Active.",
+    "why_now": "needs_human_or_ai_analysis",
+    "user_psychology_reflected": "needs_human_or_ai_analysis",
+    "lifecycle_judgement": "short_term_hotspot",
+    "china_young_women_relevance": "needs_analysis",
+    "clara_expression_qualification": "needs_clara_or_editor_review",
+    "clara_possible_angle": "Do not convert to Clara content until it matches a content pillar and cites approved Clara personal material.",
+    "source_ids": [
+      "src_google_trends_trending_now"
+    ],
+    "status": "needs_analysis"
   }
 ]

@@ -1,0 +1,15 @@
+{
+  "platform": "xiaohongshu",
+  "account_name": "文子～",
+  "profile_url": "https://xhslink.com/m/1EIaWaD1Hb1",
+  "user_id": "270032002",
+  "notes": "",
+  "connection_mode": "auto_import_folder",
+  "import_directory": "/private/tmp/clara_xhs_exports",
+  "import_patterns": "xhs*.csv",
+  "imported_files": {
+    "/private/tmp/clara_xhs_exports/xhs_auto_demo.csv": "e9528d5fa27872c0a1d838990c89430244e3cbe46b705c14d853590e9f4ab06b"
+  },
+  "status": "ready_for_auto_import",
+  "updated_at": "2026-07-13"
+}

@@ -37,5 +37,345 @@
     "heat_level": 4,
     "first_seen": "2026-07-13",
     "status": "example"
+  },
+  {
+    "id": "trend_google_20260713_lindsey_graham",
+    "title": "Google Trends: lindsey graham",
+    "summary": "lindsey graham is trending on Google Trends Trending Now (US). Search volume: 5M+ searches. Status: Active.",
+    "source_ids": [
+      "src_google_trends_trending_now"
+    ],
+    "raw_links": [
+      "https://trends.google.com/trending?geo=US&hl=en-US&hours=24"
+    ],
+    "regions": [
+      "US"
+    ],
+    "trend_tags": [
+      "google_trends",
+      "trending_now"
+    ],
+    "audience_segments": [],
+    "emotion_keywords": [],
+    "rising_speed": "1,000%",
+    "lifecycle": "short_term_hotspot",
+    "credibility": "google_trends_visible_page",
+    "china_content_transferability": "needs_analysis",
+    "clara_expression_qualification": "needs_analysis",
+    "evidence": [
+      "Google Trends Trending Now keyword: lindsey graham",
+      "Search volume: 5M+ searches",
+      "Started/status: 24h ago / Active",
+      "Related queries: lindsey graham cause of death, aortic dissection"
+    ],
+    "heat_level": 4,
+    "first_seen": "2026-07-13",
+    "status": "real_source_unreviewed"
+  },
+  {
+    "id": "trend_google_20260713_one_big_beautiful_bill_act",
+    "title": "Google Trends: one big beautiful bill act",
+    "summary": "one big beautiful bill act is trending on Google Trends Trending Now (US). Search volume: 100K+ searches. Status: Active.",
+    "source_ids": [
+      "src_google_trends_trending_now"
+    ],
+    "raw_links": [
+      "https://trends.google.com/trending?geo=US&hl=en-US&hours=24"
+    ],
+    "regions": [
+      "US"
+    ],
+    "trend_tags": [
+      "google_trends",
+      "trending_now"
+    ],
+    "audience_segments": [],
+    "emotion_keywords": [],
+    "rising_speed": "1,000%",
+    "lifecycle": "short_term_hotspot",
+    "credibility": "google_trends_visible_page",
+    "china_content_transferability": "needs_analysis",
+    "clara_expression_qualification": "needs_analysis",
+    "evidence": [
+      "Google Trends Trending Now keyword: one big beautiful bill act",
+      "Search volume: 100K+ searches",
+      "Started/status: 18h ago / Active",
+      "Related queries: it"
+    ],
+    "heat_level": 4,
+    "first_seen": "2026-07-13",
+    "status": "real_source_unreviewed"
+  },
+  {
+    "id": "trend_google_20260713_who_won_love_island",
+    "title": "Google Trends: who won love island",
+    "summary": "who won love island is trending on Google Trends Trending Now (US). Search volume: 200K+ searches. Status: Active.",
+    "source_ids": [
+      "src_google_trends_trending_now"
+    ],
+    "raw_links": [
+      "https://trends.google.com/trending?geo=US&hl=en-US&hours=24"
+    ],
+    "regions": [
+      "US"
+    ],
+    "trend_tags": [
+      "google_trends",
+      "trending_now"
+    ],
+    "audience_segments": [],
+    "emotion_keywords": [],
+    "rising_speed": "900%",
+    "lifecycle": "short_term_hotspot",
+    "credibility": "google_trends_visible_page",
+    "china_content_transferability": "needs_analysis",
+    "clara_expression_qualification": "needs_analysis",
+    "evidence": [
+      "Google Trends Trending Now keyword: who won love island",
+      "Search volume: 200K+ searches",
+      "Started/status: 10h ago / Active",
+      "Related queries: love island usa season 8 winners"
+    ],
+    "heat_level": 4,
+    "first_seen": "2026-07-13",
+    "status": "real_source_unreviewed"
+  },
+  {
+    "id": "trend_google_20260713_jeff_bezos",
+    "title": "Google Trends: jeff bezos",
+    "summary": "jeff bezos is trending on Google Trends Trending Now (US). Search volume: 50K+ searches. Status: Active.",
+    "source_ids": [
+      "src_google_trends_trending_now"
+    ],
+    "raw_links": [
+      "https://trends.google.com/trending?geo=US&hl=en-US&hours=24"
+    ],
+    "regions": [
+      "US"
+    ],
+    "trend_tags": [
+      "google_trends",
+      "trending_now"
+    ],
+    "audience_segments": [],
+    "emotion_keywords": [],
+    "rising_speed": "1,000%",
+    "lifecycle": "short_term_hotspot",
+    "credibility": "google_trends_visible_page",
+    "china_content_transferability": "needs_analysis",
+    "clara_expression_qualification": "needs_analysis",
+    "evidence": [
+      "Google Trends Trending Now keyword: jeff bezos",
+      "Search volume: 50K+ searches",
+      "Started/status: 11h ago / Active",
+      "Related queries: none parsed"
+    ],
+    "heat_level": 4,
+    "first_seen": "2026-07-13",
+    "status": "real_source_unreviewed"
+  },
+  {
+    "id": "trend_google_20260713_josh_grisetti",
+    "title": "Google Trends: josh grisetti",
+    "summary": "josh grisetti is trending on Google Trends Trending Now (US). Search volume: 20K+ searches. Status: Active.",
+    "source_ids": [
+      "src_google_trends_trending_now"
+    ],
+    "raw_links": [
+      "https://trends.google.com/trending?geo=US&hl=en-US&hours=24"
+    ],
+    "regions": [
+      "US"
+    ],
+    "trend_tags": [
+      "google_trends",
+      "trending_now"
+    ],
+    "audience_segments": [],
+    "emotion_keywords": [],
+    "rising_speed": "1,000%",
+    "lifecycle": "short_term_hotspot",
+    "credibility": "google_trends_visible_page",
+    "china_content_transferability": "needs_analysis",
+    "clara_expression_qualification": "needs_analysis",
+    "evidence": [
+      "Google Trends Trending Now keyword: josh grisetti",
+      "Search volume: 20K+ searches",
+      "Started/status: 8h ago / Active",
+      "Related queries: none parsed"
+    ],
+    "heat_level": 4,
+    "first_seen": "2026-07-13",
+    "status": "real_source_unreviewed"
+  },
+  {
+    "id": "trend_google_20260713_nascar",
+    "title": "Google Trends: nascar",
+    "summary": "nascar is trending on Google Trends Trending Now (US). Search volume: 100K+ searches. Status: Active.",
+    "source_ids": [
+      "src_google_trends_trending_now"
+    ],
+    "raw_links": [
+      "https://trends.google.com/trending?geo=US&hl=en-US&hours=24"
+    ],
+    "regions": [
+      "US"
+    ],
+    "trend_tags": [
+      "google_trends",
+      "trending_now"
+    ],
+    "audience_segments": [],
+    "emotion_keywords": [],
+    "rising_speed": "300%",
+    "lifecycle": "short_term_hotspot",
+    "credibility": "google_trends_visible_page",
+    "china_content_transferability": "needs_analysis",
+    "clara_expression_qualification": "needs_analysis",
+    "evidence": [
+      "Google Trends Trending Now keyword: nascar",
+      "Search volume: 100K+ searches",
+      "Started/status: 4h ago / Active",
+      "Related queries: nascar race today, echopark speedway"
+    ],
+    "heat_level": 4,
+    "first_seen": "2026-07-13",
+    "status": "real_source_unreviewed"
+  },
+  {
+    "id": "trend_google_20260713_sky_vs_wings",
+    "title": "Google Trends: sky vs wings",
+    "summary": "sky vs wings is trending on Google Trends Trending Now (US). Search volume: 50K+ searches. Status: Active.",
+    "source_ids": [
+      "src_google_trends_trending_now"
+    ],
+    "raw_links": [
+      "https://trends.google.com/trending?geo=US&hl=en-US&hours=24"
+    ],
+    "regions": [
+      "US"
+    ],
+    "trend_tags": [
+      "google_trends",
+      "trending_now"
+    ],
+    "audience_segments": [],
+    "emotion_keywords": [],
+    "rising_speed": "1,000%",
+    "lifecycle": "short_term_hotspot",
+    "credibility": "google_trends_visible_page",
+    "china_content_transferability": "needs_analysis",
+    "clara_expression_qualification": "needs_analysis",
+    "evidence": [
+      "Google Trends Trending Now keyword: sky vs wings",
+      "Search volume: 50K+ searches",
+      "Started/status: 7h ago / Active",
+      "Related queries: dallas wings, chicago sky, azzi fudd"
+    ],
+    "heat_level": 4,
+    "first_seen": "2026-07-13",
+    "status": "real_source_unreviewed"
+  },
+  {
+    "id": "trend_google_20260713_max_holloway_conor_mcgregor_ufc_329",
+    "title": "Google Trends: max holloway conor mcgregor ufc 329",
+    "summary": "max holloway conor mcgregor ufc 329 is trending on Google Trends Trending Now (US). Search volume: 20K+ searches. Status: Active.",
+    "source_ids": [
+      "src_google_trends_trending_now"
+    ],
+    "raw_links": [
+      "https://trends.google.com/trending?geo=US&hl=en-US&hours=24"
+    ],
+    "regions": [
+      "US"
+    ],
+    "trend_tags": [
+      "google_trends",
+      "trending_now"
+    ],
+    "audience_segments": [],
+    "emotion_keywords": [],
+    "rising_speed": "1,000%",
+    "lifecycle": "short_term_hotspot",
+    "credibility": "google_trends_visible_page",
+    "china_content_transferability": "needs_analysis",
+    "clara_expression_qualification": "needs_analysis",
+    "evidence": [
+      "Google Trends Trending Now keyword: max holloway conor mcgregor ufc 329",
+      "Search volume: 20K+ searches",
+      "Started/status: 11h ago / Active",
+      "Related queries: ufc 329 payouts, conor mc"
+    ],
+    "heat_level": 4,
+    "first_seen": "2026-07-13",
+    "status": "real_source_unreviewed"
+  },
+  {
+    "id": "trend_google_20260713_bankruptcy",
+    "title": "Google Trends: bankruptcy",
+    "summary": "bankruptcy is trending on Google Trends Trending Now (US). Search volume: 50K+ searches. Status: Active.",
+    "source_ids": [
+      "src_google_trends_trending_now"
+    ],
+    "raw_links": [
+      "https://trends.google.com/trending?geo=US&hl=en-US&hours=24"
+    ],
+    "regions": [
+      "US"
+    ],
+    "trend_tags": [
+      "google_trends",
+      "trending_now"
+    ],
+    "audience_segments": [],
+    "emotion_keywords": [],
+    "rising_speed": "1,000%",
+    "lifecycle": "short_term_hotspot",
+    "credibility": "google_trends_visible_page",
+    "china_content_transferability": "needs_analysis",
+    "clara_expression_qualification": "needs_analysis",
+    "evidence": [
+      "Google Trends Trending Now keyword: bankruptcy",
+      "Search volume: 50K+ searches",
+      "Started/status: 18h ago / Active",
+      "Related queries: none parsed"
+    ],
+    "heat_level": 4,
+    "first_seen": "2026-07-13",
+    "status": "real_source_unreviewed"
+  },
+  {
+    "id": "trend_google_20260713_bison_attack_yellowstone",
+    "title": "Google Trends: bison attack yellowstone",
+    "summary": "bison attack yellowstone is trending on Google Trends Trending Now (US). Search volume: 20K+ searches. Status: Active.",
+    "source_ids": [
+      "src_google_trends_trending_now"
+    ],
+    "raw_links": [
+      "https://trends.google.com/trending?geo=US&hl=en-US&hours=24"
+    ],
+    "regions": [
+      "US"
+    ],
+    "trend_tags": [
+      "google_trends",
+      "trending_now"
+    ],
+    "audience_segments": [],
+    "emotion_keywords": [],
+    "rising_speed": "400%",
+    "lifecycle": "short_term_hotspot",
+    "credibility": "google_trends_visible_page",
+    "china_content_transferability": "needs_analysis",
+    "clara_expression_qualification": "needs_analysis",
+    "evidence": [
+      "Google Trends Trending Now keyword: bison attack yellowstone",
+      "Search volume: 20K+ searches",
+      "Started/status: 17h ago / Active",
+      "Related queries: yellowstone bison attack, bison attack"
+    ],
+    "heat_level": 4,
+    "first_seen": "2026-07-13",
+    "status": "real_source_unreviewed"
   }
 ]

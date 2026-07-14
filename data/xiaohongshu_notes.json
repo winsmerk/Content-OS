@@ -1,0 +1,305 @@
+[
+  {
+    "note_id": "xhs_example_001",
+    "title": "示例小红书笔记",
+    "url": "",
+    "published_at": "2026-07-13",
+    "content_pillar": "new_life_solutions",
+    "metrics": {
+      "views": 1000,
+      "likes": 30,
+      "comments": 5,
+      "shares": 2,
+      "saves": 12,
+      "followers_gained": 0,
+      "completion_rate": 0.0,
+      "search_traffic": 0,
+      "business_leads": 0
+    },
+    "comment_emotions": [
+      "共鸣",
+      "提问"
+    ],
+    "review_notes": "示例数据，请替换为真实小红书后台数据"
+  },
+  {
+    "note_id": "xhs_auto_demo_001",
+    "title": "自动导入示例",
+    "url": "",
+    "published_at": "2026-07-13",
+    "content_pillar": "",
+    "metrics": {
+      "views": 2300,
+      "likes": 88,
+      "comments": 9,
+      "shares": 4,
+      "saves": 31,
+      "followers_gained": 0,
+      "completion_rate": 0.0,
+      "search_traffic": 0,
+      "business_leads": 0
+    },
+    "comment_emotions": [],
+    "review_notes": ""
+  },
+  {
+    "note_id": "xhs_table_demo_001",
+    "title": "表格导入示例",
+    "url": "",
+    "published_at": "2026-07-13",
+    "content_pillar": "new_life_solutions",
+    "metrics": {
+      "views": 4500,
+      "likes": 210,
+      "comments": 18,
+      "shares": 9,
+      "saves": 95,
+      "followers_gained": 0,
+      "completion_rate": 0.0,
+      "search_traffic": 0,
+      "business_leads": 0
+    },
+    "comment_emotions": [],
+    "review_notes": ""
+  },
+  {
+    "note_id": "manual_001",
+    "title": "未命名笔记 1",
+    "url": "",
+    "published_at": "",
+    "content_pillar": "",
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "followers_gained": 0,
+      "completion_rate": 0.0,
+      "search_traffic": 0,
+      "business_leads": 0
+    },
+    "comment_emotions": [],
+    "review_notes": ""
+  },
+  {
+    "note_id": "manual_002",
+    "title": "未命名笔记 2",
+    "url": "",
+    "published_at": "",
+    "content_pillar": "",
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "followers_gained": 0,
+      "completion_rate": 0.0,
+      "search_traffic": 0,
+      "business_leads": 0
+    },
+    "comment_emotions": [],
+    "review_notes": ""
+  },
+  {
+    "note_id": "manual_003",
+    "title": "未命名笔记 3",
+    "url": "",
+    "published_at": "",
+    "content_pillar": "",
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "followers_gained": 0,
+      "completion_rate": 0.0,
+      "search_traffic": 0,
+      "business_leads": 0
+    },
+    "comment_emotions": [],
+    "review_notes": ""
+  },
+  {
+    "note_id": "manual_004",
+    "title": "未命名笔记 4",
+    "url": "",
+    "published_at": "",
+    "content_pillar": "",
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "followers_gained": 0,
+      "completion_rate": 0.0,
+      "search_traffic": 0,
+      "business_leads": 0
+    },
+    "comment_emotions": [],
+    "review_notes": ""
+  },
+  {
+    "note_id": "manual_005",
+    "title": "未命名笔记 5",
+    "url": "",
+    "published_at": "",
+    "content_pillar": "",
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "followers_gained": 0,
+      "completion_rate": 0.0,
+      "search_traffic": 0,
+      "business_leads": 0
+    },
+    "comment_emotions": [],
+    "review_notes": ""
+  },
+  {
+    "note_id": "manual_006",
+    "title": "未命名笔记 6",
+    "url": "",
+    "published_at": "",
+    "content_pillar": "",
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "followers_gained": 0,
+      "completion_rate": 0.0,
+      "search_traffic": 0,
+      "business_leads": 0
+    },
+    "comment_emotions": [],
+    "review_notes": ""
+  },
+  {
+    "note_id": "manual_007",
+    "title": "未命名笔记 7",
+    "url": "",
+    "published_at": "",
+    "content_pillar": "",
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "followers_gained": 0,
+      "completion_rate": 0.0,
+      "search_traffic": 0,
+      "business_leads": 0
+    },
+    "comment_emotions": [],
+    "review_notes": ""
+  },
+  {
+    "note_id": "manual_008",
+    "title": "未命名笔记 8",
+    "url": "",
+    "published_at": "",
+    "content_pillar": "",
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "followers_gained": 0,
+      "completion_rate": 0.0,
+      "search_traffic": 0,
+      "business_leads": 0
+    },
+    "comment_emotions": [],
+    "review_notes": ""
+  },
+  {
+    "note_id": "manual_009",
+    "title": "未命名笔记 9",
+    "url": "",
+    "published_at": "",
+    "content_pillar": "",
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "followers_gained": 0,
+      "completion_rate": 0.0,
+      "search_traffic": 0,
+      "business_leads": 0
+    },
+    "comment_emotions": [],
+    "review_notes": ""
+  },
+  {
+    "note_id": "manual_010",
+    "title": "未命名笔记 10",
+    "url": "",
+    "published_at": "",
+    "content_pillar": "",
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "followers_gained": 0,
+      "completion_rate": 0.0,
+      "search_traffic": 0,
+      "business_leads": 0
+    },
+    "comment_emotions": [],
+    "review_notes": ""
+  },
+  {
+    "note_id": "manual_011",
+    "title": "未命名笔记 11",
+    "url": "",
+    "published_at": "",
+    "content_pillar": "",
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "followers_gained": 0,
+      "completion_rate": 0.0,
+      "search_traffic": 0,
+      "business_leads": 0
+    },
+    "comment_emotions": [],
+    "review_notes": ""
+  },
+  {
+    "note_id": "manual_012",
+    "title": "未命名笔记 12",
+    "url": "",
+    "published_at": "",
+    "content_pillar": "",
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "followers_gained": 0,
+      "completion_rate": 0.0,
+      "search_traffic": 0,
+      "business_leads": 0
+    },
+    "comment_emotions": [],
+    "review_notes": ""
+  }
+]

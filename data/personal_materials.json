@@ -40,5 +40,33 @@
     "public_data": [],
     "private_or_forbidden_data": [],
     "source_note": "/Users/lww/Downloads/内容Agent.md"
+  },
+  {
+    "id": "pm_user_003",
+    "type": "experience",
+    "title": "oppo 策划",
+    "details": "在oppo做策划，主导过千万消费级的活动",
+    "content_pillars": [],
+    "material_forms": [],
+    "tags": [],
+    "verification_status": "user_confirmed",
+    "usable_boundaries": "全网公开",
+    "public_data": [],
+    "private_or_forbidden_data": [],
+    "source_note": "Desktop App input"
+  },
+  {
+    "id": "pm_user_004",
+    "type": "experience",
+    "title": "小红书博主",
+    "details": "已做了三年的小红书博主，小红书粉丝10万，主要分享成功人士访谈，巴厘岛生活指南，如何赚钱，以及如何健康生活",
+    "content_pillars": [],
+    "material_forms": [],
+    "tags": [],
+    "verification_status": "approved",
+    "usable_boundaries": "全网公开",
+    "public_data": [],
+    "private_or_forbidden_data": [],
+    "source_note": "Desktop App input"
   }
 ]

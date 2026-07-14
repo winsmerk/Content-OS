@@ -24,6 +24,21 @@ tests/                  单元测试
 workflows/              五个角色工作流 SOP
 ```
 
+## 填写指南
+
+需要 Clara 人工补充的资料与填写方法见：`docs/clara_fill_in_guide.md`。
+
+
+## 桌面 App MVP
+
+第一版本地 App 启动器已放在 `app/run_app.py`。如果系统没有 `_tkinter`，会自动降级为本地浏览器版 App。运行方式：
+
+```bash
+./scripts/run_desktop_app.sh
+```
+
+App 当前支持：个人资料填写、真实素材录入、资料完整度检查、调用内容工作流生成示例输出。Tkinter 可用时打开桌面窗口；不可用时打开 `http://127.0.0.1:8765` 本地 App。
+
 ## 快速验证
 
 ```bash
@@ -44,6 +59,57 @@ PYTHONPATH=src python3 -m clara_content_os.automation
 - `weekly_performance_review.output.json`
 
 如果没有 `approved` 选题和已确认 Clara 个人素材，脚本包会保持为空或阻塞状态，这是为了避免虚构 Clara 的经历。
+
+
+
+## 接入用户小红书账号数据
+
+第一版采用合规的自动导入模式：用户从小红书创作中心/账号后台导出或下载自己的笔记数据到指定文件夹，系统自动扫描新增 CSV 并导入。系统不抓取、不绕过登录、不保存账号密码。
+
+App 路径：`小红书账号`
+
+导入后会写入：
+
+- `profiles/xiaohongshu_account.json`
+- `data/xiaohongshu_notes.json`
+- `data/content_performance.json`
+- `data/sources.json`
+
+建议 CSV 至少包含：`note_id,title,published_at,views,likes,saves,comments,shares`。
+
+表格页面导入：
+
+本地 App 侧边栏进入 `小红书表格导入`，可以直接从 Excel、飞书表格、Numbers 或小红书后台数据表复制整块数据粘贴。系统会自动识别逗号 CSV 或制表符 TSV。
+
+支持常见中文表头：`笔记ID`、`标题`、`发布时间`、`阅读量`、`点赞`、`收藏`、`评论`、`分享`、`评论情绪`。
+
+自动扫描命令：
+
+```bash
+python3 scripts/auto_import_xiaohongshu.py --directory ~/Downloads --patterns 'xhs*.csv,小红书*.csv,rednote*.csv'
+```
+
+如果要强制重导入已处理文件：
+
+```bash
+python3 scripts/auto_import_xiaohongshu.py --directory ~/Downloads --force
+```
+
+## 接入真实资讯源：Google Trends
+
+系统已接入 Google Trends Trending Now。手动更新方式：
+
+```bash
+python3 scripts/update_google_trends.py --geo US --hl en-US --limit 20
+```
+
+本地 App 中也可以进入 `生成报告`，点击 `更新 Google Trends`。采集结果会写入：
+
+- `data/sources.json`
+- `data/trend_signals.json`
+- `data/trend_interpretations.json`
+
+说明：Google Trends 没有稳定公开 API，当前采集器解析 Google Trends Trending Now 可见页面结构；如果 Google 改版或限流，脚本会明确报错，不会伪造趋势。
 
 ## 重要原则
 

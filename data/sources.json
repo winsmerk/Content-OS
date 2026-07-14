@@ -50,5 +50,42 @@
     "auto_collect": false,
     "valid_topic_count": 0,
     "notes": "示例来源，仅用于测试数据结构。"
+  },
+  {
+    "id": "src_google_trends_trending_now",
+    "name": "Google Trends - Trending Now",
+    "type": "trend_page",
+    "url": "https://trends.google.com/trending?geo=US&hl=en-US&hours=24",
+    "region": "US",
+    "language": "en-US",
+    "focus_area": [
+      "search_trends",
+      "public_interest",
+      "hotspots"
+    ],
+    "credibility": "high_platform_signal",
+    "update_frequency": "daily_or_manual",
+    "auto_collect": true,
+    "valid_topic_count": 0,
+    "notes": "Real Google Trends Trending Now page. Parsed from visible page markup; may fail if Google changes structure or rate-limits access."
+  },
+  {
+    "id": "src_xiaohongshu_user_account",
+    "name": "小红书用户账号数据",
+    "type": "owned_account_auto_import_export",
+    "url": "https://xhslink.com/m/1EIaWaD1Hb1",
+    "region": "china",
+    "language": "zh-CN",
+    "focus_area": [
+      "owned_content",
+      "xiaohongshu",
+      "performance",
+      "comments"
+    ],
+    "credibility": "user_provided_owned_data",
+    "update_frequency": "folder_scan_or_manual",
+    "auto_collect": true,
+    "valid_topic_count": 0,
+    "notes": "用户本人从小红书创作中心/账号后台导出或复制的数据。系统自动扫描本地导出文件夹；不抓取、不绕过登录、不保存账号密码。"
   }
 ]

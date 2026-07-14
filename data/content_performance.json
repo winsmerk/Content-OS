@@ -39,5 +39,653 @@
     },
     "worth_sequel": false,
     "review_notes": "脚本 ID 为占位，不参与真实复盘。"
+  },
+  {
+    "id": "perf_xhs_xhs_example_001",
+    "script_id": "xhs_note_xhs_example_001",
+    "platform": "xiaohongshu",
+    "published_at": "2026-07-13",
+    "content_pillar": "new_life_solutions",
+    "topic": "示例小红书笔记",
+    "title_structure": "needs_analysis",
+    "opening_type": "needs_analysis",
+    "video_duration_seconds": 0,
+    "metrics": {
+      "views": 1000,
+      "likes": 30,
+      "comments": 5,
+      "shares": 2,
+      "saves": 12,
+      "followers_gained": 0,
+      "completion_rate": 0.0,
+      "search_traffic": 0,
+      "business_leads": 0
+    },
+    "qualitative_feedback": [],
+    "comment_emotions": [
+      "共鸣",
+      "提问"
+    ],
+    "problem_diagnosis": {
+      "topic": "needs_analysis",
+      "title": "needs_analysis",
+      "opening": "needs_analysis",
+      "pace": "needs_analysis",
+      "expression": "needs_analysis"
+    },
+    "high_quality_signals": {
+      "trust": 0,
+      "commercial_opportunity": 0,
+      "interview_resources": 0,
+      "startup_collaboration": 0
+    },
+    "worth_sequel": false,
+    "review_notes": "示例数据，请替换为真实小红书后台数据",
+    "source_ids": [
+      "src_xiaohongshu_user_account"
+    ],
+    "raw_url": ""
+  },
+  {
+    "id": "perf_xhs_xhs_auto_demo_001",
+    "script_id": "xhs_note_xhs_auto_demo_001",
+    "platform": "xiaohongshu",
+    "published_at": "2026-07-13",
+    "content_pillar": "",
+    "topic": "自动导入示例",
+    "title_structure": "needs_analysis",
+    "opening_type": "needs_analysis",
+    "video_duration_seconds": 0,
+    "metrics": {
+      "views": 2300,
+      "likes": 88,
+      "comments": 9,
+      "shares": 4,
+      "saves": 31,
+      "followers_gained": 0,
+      "completion_rate": 0.0,
+      "search_traffic": 0,
+      "business_leads": 0
+    },
+    "qualitative_feedback": [],
+    "comment_emotions": [],
+    "problem_diagnosis": {
+      "topic": "needs_analysis",
+      "title": "needs_analysis",
+      "opening": "needs_analysis",
+      "pace": "needs_analysis",
+      "expression": "needs_analysis"
+    },
+    "high_quality_signals": {
+      "trust": 0,
+      "commercial_opportunity": 0,
+      "interview_resources": 0,
+      "startup_collaboration": 0
+    },
+    "worth_sequel": false,
+    "review_notes": "",
+    "source_ids": [
+      "src_xiaohongshu_user_account"
+    ],
+    "raw_url": ""
+  },
+  {
+    "id": "perf_xhs_xhs_table_demo_001",
+    "script_id": "xhs_note_xhs_table_demo_001",
+    "platform": "xiaohongshu",
+    "published_at": "2026-07-13",
+    "content_pillar": "new_life_solutions",
+    "topic": "表格导入示例",
+    "title_structure": "needs_analysis",
+    "opening_type": "needs_analysis",
+    "video_duration_seconds": 0,
+    "metrics": {
+      "views": 4500,
+      "likes": 210,
+      "comments": 18,
+      "shares": 9,
+      "saves": 95,
+      "followers_gained": 0,
+      "completion_rate": 0.0,
+      "search_traffic": 0,
+      "business_leads": 0
+    },
+    "qualitative_feedback": [],
+    "comment_emotions": [],
+    "problem_diagnosis": {
+      "topic": "needs_analysis",
+      "title": "needs_analysis",
+      "opening": "needs_analysis",
+      "pace": "needs_analysis",
+      "expression": "needs_analysis"
+    },
+    "high_quality_signals": {
+      "trust": 0,
+      "commercial_opportunity": 0,
+      "interview_resources": 0,
+      "startup_collaboration": 0
+    },
+    "worth_sequel": false,
+    "review_notes": "",
+    "source_ids": [
+      "src_xiaohongshu_user_account"
+    ],
+    "raw_url": ""
+  },
+  {
+    "id": "perf_xhs_manual_001",
+    "script_id": "xhs_note_manual_001",
+    "platform": "xiaohongshu",
+    "published_at": "",
+    "content_pillar": "",
+    "topic": "未命名笔记 1",
+    "title_structure": "needs_analysis",
+    "opening_type": "needs_analysis",
+    "video_duration_seconds": 0,
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "followers_gained": 0,
+      "completion_rate": 0.0,
+      "search_traffic": 0,
+      "business_leads": 0
+    },
+    "qualitative_feedback": [],
+    "comment_emotions": [],
+    "problem_diagnosis": {
+      "topic": "needs_analysis",
+      "title": "needs_analysis",
+      "opening": "needs_analysis",
+      "pace": "needs_analysis",
+      "expression": "needs_analysis"
+    },
+    "high_quality_signals": {
+      "trust": 0,
+      "commercial_opportunity": 0,
+      "interview_resources": 0,
+      "startup_collaboration": 0
+    },
+    "worth_sequel": false,
+    "review_notes": "",
+    "source_ids": [
+      "src_xiaohongshu_user_account"
+    ],
+    "raw_url": ""
+  },
+  {
+    "id": "perf_xhs_manual_002",
+    "script_id": "xhs_note_manual_002",
+    "platform": "xiaohongshu",
+    "published_at": "",
+    "content_pillar": "",
+    "topic": "未命名笔记 2",
+    "title_structure": "needs_analysis",
+    "opening_type": "needs_analysis",
+    "video_duration_seconds": 0,
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "followers_gained": 0,
+      "completion_rate": 0.0,
+      "search_traffic": 0,
+      "business_leads": 0
+    },
+    "qualitative_feedback": [],
+    "comment_emotions": [],
+    "problem_diagnosis": {
+      "topic": "needs_analysis",
+      "title": "needs_analysis",
+      "opening": "needs_analysis",
+      "pace": "needs_analysis",
+      "expression": "needs_analysis"
+    },
+    "high_quality_signals": {
+      "trust": 0,
+      "commercial_opportunity": 0,
+      "interview_resources": 0,
+      "startup_collaboration": 0
+    },
+    "worth_sequel": false,
+    "review_notes": "",
+    "source_ids": [
+      "src_xiaohongshu_user_account"
+    ],
+    "raw_url": ""
+  },
+  {
+    "id": "perf_xhs_manual_003",
+    "script_id": "xhs_note_manual_003",
+    "platform": "xiaohongshu",
+    "published_at": "",
+    "content_pillar": "",
+    "topic": "未命名笔记 3",
+    "title_structure": "needs_analysis",
+    "opening_type": "needs_analysis",
+    "video_duration_seconds": 0,
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "followers_gained": 0,
+      "completion_rate": 0.0,
+      "search_traffic": 0,
+      "business_leads": 0
+    },
+    "qualitative_feedback": [],
+    "comment_emotions": [],
+    "problem_diagnosis": {
+      "topic": "needs_analysis",
+      "title": "needs_analysis",
+      "opening": "needs_analysis",
+      "pace": "needs_analysis",
+      "expression": "needs_analysis"
+    },
+    "high_quality_signals": {
+      "trust": 0,
+      "commercial_opportunity": 0,
+      "interview_resources": 0,
+      "startup_collaboration": 0
+    },
+    "worth_sequel": false,
+    "review_notes": "",
+    "source_ids": [
+      "src_xiaohongshu_user_account"
+    ],
+    "raw_url": ""
+  },
+  {
+    "id": "perf_xhs_manual_004",
+    "script_id": "xhs_note_manual_004",
+    "platform": "xiaohongshu",
+    "published_at": "",
+    "content_pillar": "",
+    "topic": "未命名笔记 4",
+    "title_structure": "needs_analysis",
+    "opening_type": "needs_analysis",
+    "video_duration_seconds": 0,
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "followers_gained": 0,
+      "completion_rate": 0.0,
+      "search_traffic": 0,
+      "business_leads": 0
+    },
+    "qualitative_feedback": [],
+    "comment_emotions": [],
+    "problem_diagnosis": {
+      "topic": "needs_analysis",
+      "title": "needs_analysis",
+      "opening": "needs_analysis",
+      "pace": "needs_analysis",
+      "expression": "needs_analysis"
+    },
+    "high_quality_signals": {
+      "trust": 0,
+      "commercial_opportunity": 0,
+      "interview_resources": 0,
+      "startup_collaboration": 0
+    },
+    "worth_sequel": false,
+    "review_notes": "",
+    "source_ids": [
+      "src_xiaohongshu_user_account"
+    ],
+    "raw_url": ""
+  },
+  {
+    "id": "perf_xhs_manual_005",
+    "script_id": "xhs_note_manual_005",
+    "platform": "xiaohongshu",
+    "published_at": "",
+    "content_pillar": "",
+    "topic": "未命名笔记 5",
+    "title_structure": "needs_analysis",
+    "opening_type": "needs_analysis",
+    "video_duration_seconds": 0,
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "followers_gained": 0,
+      "completion_rate": 0.0,
+      "search_traffic": 0,
+      "business_leads": 0
+    },
+    "qualitative_feedback": [],
+    "comment_emotions": [],
+    "problem_diagnosis": {
+      "topic": "needs_analysis",
+      "title": "needs_analysis",
+      "opening": "needs_analysis",
+      "pace": "needs_analysis",
+      "expression": "needs_analysis"
+    },
+    "high_quality_signals": {
+      "trust": 0,
+      "commercial_opportunity": 0,
+      "interview_resources": 0,
+      "startup_collaboration": 0
+    },
+    "worth_sequel": false,
+    "review_notes": "",
+    "source_ids": [
+      "src_xiaohongshu_user_account"
+    ],
+    "raw_url": ""
+  },
+  {
+    "id": "perf_xhs_manual_006",
+    "script_id": "xhs_note_manual_006",
+    "platform": "xiaohongshu",
+    "published_at": "",
+    "content_pillar": "",
+    "topic": "未命名笔记 6",
+    "title_structure": "needs_analysis",
+    "opening_type": "needs_analysis",
+    "video_duration_seconds": 0,
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "followers_gained": 0,
+      "completion_rate": 0.0,
+      "search_traffic": 0,
+      "business_leads": 0
+    },
+    "qualitative_feedback": [],
+    "comment_emotions": [],
+    "problem_diagnosis": {
+      "topic": "needs_analysis",
+      "title": "needs_analysis",
+      "opening": "needs_analysis",
+      "pace": "needs_analysis",
+      "expression": "needs_analysis"
+    },
+    "high_quality_signals": {
+      "trust": 0,
+      "commercial_opportunity": 0,
+      "interview_resources": 0,
+      "startup_collaboration": 0
+    },
+    "worth_sequel": false,
+    "review_notes": "",
+    "source_ids": [
+      "src_xiaohongshu_user_account"
+    ],
+    "raw_url": ""
+  },
+  {
+    "id": "perf_xhs_manual_007",
+    "script_id": "xhs_note_manual_007",
+    "platform": "xiaohongshu",
+    "published_at": "",
+    "content_pillar": "",
+    "topic": "未命名笔记 7",
+    "title_structure": "needs_analysis",
+    "opening_type": "needs_analysis",
+    "video_duration_seconds": 0,
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "followers_gained": 0,
+      "completion_rate": 0.0,
+      "search_traffic": 0,
+      "business_leads": 0
+    },
+    "qualitative_feedback": [],
+    "comment_emotions": [],
+    "problem_diagnosis": {
+      "topic": "needs_analysis",
+      "title": "needs_analysis",
+      "opening": "needs_analysis",
+      "pace": "needs_analysis",
+      "expression": "needs_analysis"
+    },
+    "high_quality_signals": {
+      "trust": 0,
+      "commercial_opportunity": 0,
+      "interview_resources": 0,
+      "startup_collaboration": 0
+    },
+    "worth_sequel": false,
+    "review_notes": "",
+    "source_ids": [
+      "src_xiaohongshu_user_account"
+    ],
+    "raw_url": ""
+  },
+  {
+    "id": "perf_xhs_manual_008",
+    "script_id": "xhs_note_manual_008",
+    "platform": "xiaohongshu",
+    "published_at": "",
+    "content_pillar": "",
+    "topic": "未命名笔记 8",
+    "title_structure": "needs_analysis",
+    "opening_type": "needs_analysis",
+    "video_duration_seconds": 0,
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "followers_gained": 0,
+      "completion_rate": 0.0,
+      "search_traffic": 0,
+      "business_leads": 0
+    },
+    "qualitative_feedback": [],
+    "comment_emotions": [],
+    "problem_diagnosis": {
+      "topic": "needs_analysis",
+      "title": "needs_analysis",
+      "opening": "needs_analysis",
+      "pace": "needs_analysis",
+      "expression": "needs_analysis"
+    },
+    "high_quality_signals": {
+      "trust": 0,
+      "commercial_opportunity": 0,
+      "interview_resources": 0,
+      "startup_collaboration": 0
+    },
+    "worth_sequel": false,
+    "review_notes": "",
+    "source_ids": [
+      "src_xiaohongshu_user_account"
+    ],
+    "raw_url": ""
+  },
+  {
+    "id": "perf_xhs_manual_009",
+    "script_id": "xhs_note_manual_009",
+    "platform": "xiaohongshu",
+    "published_at": "",
+    "content_pillar": "",
+    "topic": "未命名笔记 9",
+    "title_structure": "needs_analysis",
+    "opening_type": "needs_analysis",
+    "video_duration_seconds": 0,
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "followers_gained": 0,
+      "completion_rate": 0.0,
+      "search_traffic": 0,
+      "business_leads": 0
+    },
+    "qualitative_feedback": [],
+    "comment_emotions": [],
+    "problem_diagnosis": {
+      "topic": "needs_analysis",
+      "title": "needs_analysis",
+      "opening": "needs_analysis",
+      "pace": "needs_analysis",
+      "expression": "needs_analysis"
+    },
+    "high_quality_signals": {
+      "trust": 0,
+      "commercial_opportunity": 0,
+      "interview_resources": 0,
+      "startup_collaboration": 0
+    },
+    "worth_sequel": false,
+    "review_notes": "",
+    "source_ids": [
+      "src_xiaohongshu_user_account"
+    ],
+    "raw_url": ""
+  },
+  {
+    "id": "perf_xhs_manual_010",
+    "script_id": "xhs_note_manual_010",
+    "platform": "xiaohongshu",
+    "published_at": "",
+    "content_pillar": "",
+    "topic": "未命名笔记 10",
+    "title_structure": "needs_analysis",
+    "opening_type": "needs_analysis",
+    "video_duration_seconds": 0,
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "followers_gained": 0,
+      "completion_rate": 0.0,
+      "search_traffic": 0,
+      "business_leads": 0
+    },
+    "qualitative_feedback": [],
+    "comment_emotions": [],
+    "problem_diagnosis": {
+      "topic": "needs_analysis",
+      "title": "needs_analysis",
+      "opening": "needs_analysis",
+      "pace": "needs_analysis",
+      "expression": "needs_analysis"
+    },
+    "high_quality_signals": {
+      "trust": 0,
+      "commercial_opportunity": 0,
+      "interview_resources": 0,
+      "startup_collaboration": 0
+    },
+    "worth_sequel": false,
+    "review_notes": "",
+    "source_ids": [
+      "src_xiaohongshu_user_account"
+    ],
+    "raw_url": ""
+  },
+  {
+    "id": "perf_xhs_manual_011",
+    "script_id": "xhs_note_manual_011",
+    "platform": "xiaohongshu",
+    "published_at": "",
+    "content_pillar": "",
+    "topic": "未命名笔记 11",
+    "title_structure": "needs_analysis",
+    "opening_type": "needs_analysis",
+    "video_duration_seconds": 0,
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "followers_gained": 0,
+      "completion_rate": 0.0,
+      "search_traffic": 0,
+      "business_leads": 0
+    },
+    "qualitative_feedback": [],
+    "comment_emotions": [],
+    "problem_diagnosis": {
+      "topic": "needs_analysis",
+      "title": "needs_analysis",
+      "opening": "needs_analysis",
+      "pace": "needs_analysis",
+      "expression": "needs_analysis"
+    },
+    "high_quality_signals": {
+      "trust": 0,
+      "commercial_opportunity": 0,
+      "interview_resources": 0,
+      "startup_collaboration": 0
+    },
+    "worth_sequel": false,
+    "review_notes": "",
+    "source_ids": [
+      "src_xiaohongshu_user_account"
+    ],
+    "raw_url": ""
+  },
+  {
+    "id": "perf_xhs_manual_012",
+    "script_id": "xhs_note_manual_012",
+    "platform": "xiaohongshu",
+    "published_at": "",
+    "content_pillar": "",
+    "topic": "未命名笔记 12",
+    "title_structure": "needs_analysis",
+    "opening_type": "needs_analysis",
+    "video_duration_seconds": 0,
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "followers_gained": 0,
+      "completion_rate": 0.0,
+      "search_traffic": 0,
+      "business_leads": 0
+    },
+    "qualitative_feedback": [],
+    "comment_emotions": [],
+    "problem_diagnosis": {
+      "topic": "needs_analysis",
+      "title": "needs_analysis",
+      "opening": "needs_analysis",
+      "pace": "needs_analysis",
+      "expression": "needs_analysis"
+    },
+    "high_quality_signals": {
+      "trust": 0,
+      "commercial_opportunity": 0,
+      "interview_resources": 0,
+      "startup_collaboration": 0
+    },
+    "worth_sequel": false,
+    "review_notes": "",
+    "source_ids": [
+      "src_xiaohongshu_user_account"
+    ],
+    "raw_url": ""
   }
 ]

@@ -2,21 +2,38 @@
   "type": "weekly_performance_review",
   "week_of": "2026-W29",
   "totals": {
-    "views": 0,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0,
-    "saves": 0
+    "views": 7800,
+    "likes": 328,
+    "comments": 32,
+    "shares": 15,
+    "saves": 138,
+    "followers_gained": 0,
+    "business_leads": 0
   },
+  "diagnosis_dimensions": {
+    "topic": "needs_real_performance_data",
+    "title": "needs_real_performance_data",
+    "opening": "needs_real_performance_data",
+    "pace": "needs_real_performance_data",
+    "expression": "needs_real_performance_data"
+  },
+  "quality_signals": [
+    "high_quality_followers",
+    "user_trust",
+    "brand_inquiries",
+    "product_conversion",
+    "interview_resources",
+    "startup_collaboration"
+  ],
   "ip_rule_suggestions": [
     {
       "type": "ip_rule_change_proposal",
       "status": "needs_human_review",
       "current_rule": "不因单条内容表现自动改变 Clara 核心定位。",
-      "proposed_rule": "若连续四周同一主题高保存、高评论，可人工评估是否提高该主题权重。",
-      "reason": "复盘可提出规则建议，但需要人工确认。",
+      "proposed_rule": "若连续四周同一母题同时带来高保存、高质量评论和商业线索，可人工评估是否提高该母题权重。",
+      "reason": "复盘不能只看播放量，还要看信任、商业机会和长期IP资产。",
       "enforcement": "proposal_only_do_not_auto_apply"
     }
   ],
-  "markdown": "# Clara 内容复盘报告｜2026-W29\n\n## 数据汇总\n\n- views: 0\n- likes: 0\n- comments: 0\n- shares: 0\n- saves: 0\n\n## IP 规则建议\n\n- 当前规则：不因单条内容表现自动改变 Clara 核心定位。\n- 建议规则：若连续四周同一主题高保存、高评论，可人工评估是否提高该主题权重。\n- 状态：`needs_human_review`\n"
+  "markdown": "# Clara 内容复盘报告｜2026-W29\n\n## 数据汇总\n\n- views: 7800\n- likes: 328\n- comments: 32\n- shares: 15\n- saves: 138\n- followers_gained: 0\n- business_leads: 0\n\n## 诊断维度\n\n- topic: needs_real_performance_data\n- title: needs_real_performance_data\n- opening: needs_real_performance_data\n- pace: needs_real_performance_data\n- expression: needs_real_performance_data\n\n## IP 规则建议\n\n- 当前规则：不因单条内容表现自动改变 Clara 核心定位。\n- 建议规则：若连续四周同一母题同时带来高保存、高质量评论和商业线索，可人工评估是否提高该母题权重。\n- 状态：`needs_human_review`\n"
 }

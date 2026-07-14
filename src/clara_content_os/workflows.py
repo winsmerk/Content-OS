@@ -26,7 +26,15 @@ def _citation_block(source_ids: list[str], personal_material_ids: list[str] | No
 
 def generate_daily_trend_brief(database: dict[str, Any], today: date | None = None) -> dict[str, Any]:
     today = today or date.today()
-    trends = database.get("trend_signals", [])[:3]
+    all_trends = database.get("trend_signals", [])
+    trends = sorted(
+        all_trends,
+        key=lambda item: (
+            "src_google_trends_trending_now" not in item.get("source_ids", []),
+            item.get("status") == "example",
+            item.get("first_seen", ""),
+        ),
+    )[:3]
     psychology = database.get("user_psychology", [])[:3]
     structures = database.get("viral_structures", [])[:5]
     topics = database.get("topics", [])[:5]
@@ -215,9 +223,7 @@ def _render_trend_brief_markdown(day: str, output: dict[str, Any]) -> str:
         lines.append(f"- {item.get('title')}（{item.get('status')}）")
     lines.extend(["", "## 窗口型话题"])
     lines.append(output["window_topic"].get("title") if output["window_topic"] else "暂无。")
-    return "
-".join(lines).strip() + "
-"
+    return "\n".join(lines).strip() + "\n"
 
 
 def _render_topic_pack_markdown(week_of: str, output: dict[str, Any]) -> str:
@@ -243,9 +249,7 @@ def _render_topic_pack_markdown(week_of: str, output: dict[str, Any]) -> str:
             f"- Clara 素材：{', '.join(item['citations']['personal_material_ids'])}",
             "",
         ])
-    return "
-".join(lines).strip() + "
-"
+    return "\n".join(lines).strip() + "\n"
 
 
 def _render_script_markdown(script: dict[str, Any]) -> str:
@@ -281,9 +285,7 @@ def _render_script_markdown(script: dict[str, Any]) -> str:
         f"- 信息来源：{', '.join(script['citations']['source_ids'])}",
         f"- Clara 素材：{', '.join(script['citations']['personal_material_ids'])}",
     ])
-    return "
-".join(lines).strip() + "
-"
+    return "\n".join(lines).strip() + "\n"
 
 
 def _render_review_markdown(
@@ -306,6 +308,4 @@ def _render_review_markdown(
             f"- 状态：`{proposal['status']}`",
             "",
         ])
-    return "
-".join(lines).strip() + "
-"
+    return "\n".join(lines).strip() + "\n"
